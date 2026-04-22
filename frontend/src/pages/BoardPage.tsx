@@ -123,10 +123,6 @@ export function BoardPage() {
 
   return (
     <div className="h-screen overflow-hidden bg-background">
-      <div className="fixed inset-0 -z-10 opacity-70">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_10%_20%,rgba(37,99,235,0.12),transparent_34%),radial-gradient(circle_at_90%_0%,rgba(14,165,233,0.1),transparent_30%),radial-gradient(circle_at_40%_100%,rgba(34,197,94,0.08),transparent_42%)]" />
-      </div>
-
       <Header />
 
       <main className="mx-auto flex h-[calc(100vh-10rem)] max-w-7xl flex-col overflow-hidden px-4 py-8 sm:px-6 sm:py-10 lg:px-8">

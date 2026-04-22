@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 
 interface TaskCardProps {
   task: Task;
-  isOverlay?: boolean;
+    isOverlay?: boolean;
   onDelete?: (taskId: string) => void;
 }
 
